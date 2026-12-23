@@ -1,20 +1,20 @@
 {
-  "name": "trueberryless",
-  "homepage": "https://github.com/trueberryless/trueberryless",
+  "name": "astro-portfolio-template",
+  "homepage": "https://astro-portfolio-template-tbl.netlify.app/",
   "bugs": {
-    "url": "https://github.com/trueberryless/trueberryless/issues"
+    "url": "https://github.com/trueberryless/astro-portfolio-template/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/trueberryless/trueberryless.git"
+    "url": "https://github.com/trueberryless/astro-portfolio-template.git"
   },
   "license": "MIT",
   "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
   "scripts": {
-    "dev": "astro dev",
+    "astro": "astro",
     "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "astro dev",
+    "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/netlify": "^8.0.0",
@@ -27,9 +27,9 @@
     "react-dom": "^19.2.4"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
-    "prettier": "3.8.1",
-    "prettier-plugin-astro": "0.14.1"
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2"
   },
   "packageManager": "pnpm@12.6.0"
 }
