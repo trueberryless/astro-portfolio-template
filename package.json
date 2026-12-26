@@ -29,5 +29,5 @@
   "devDependencies": {
     "oxfmt": "^0.84.0"
   },
-  "packageManager": "pnpm@12.6.0"
+  "packageManager": "pnpm@12.30.1"
 }
