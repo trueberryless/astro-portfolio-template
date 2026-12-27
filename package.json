@@ -1,5 +1,7 @@
 {
   "name": "astro-portfolio-template",
+  "private": true,
+  "description": "Personal Portfolio Template Powered by Astro",
   "homepage": "https://astro-portfolio-template-tbl.netlify.app/",
   "bugs": {
     "url": "https://github.com/trueberryless/astro-portfolio-template/issues"
