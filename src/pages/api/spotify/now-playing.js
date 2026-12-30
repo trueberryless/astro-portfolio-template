@@ -10,6 +10,7 @@ const basic = Buffer.from(`${CLIENT_ID}:${CLIENT_SECRET}`).toString("base64");
 const NOW_PLAYING_ENDPOINT =
   "https://api.spotify.com/v1/me/player/currently-playing";
 const TOKEN_ENDPOINT = "https://accounts.spotify.com/api/token";
+const CACHE_CONTROL = "public, s-maxage=30";
 
 const getAccessToken = async () => {
   const response = await fetch(TOKEN_ENDPOINT, {
@@ -41,13 +42,19 @@ export async function GET() {
   const response = await getNowPlaying();
 
   if (response.status === 204 || response.status > 400) {
-    return new Response(null, { status: 204 });
+    return new Response(null, {
+      status: 204,
+      headers: { "Cache-Control": CACHE_CONTROL },
+    });
   }
 
   const song = await response.json();
 
   if (!song.item) {
-    return new Response(null, { status: 204 });
+    return new Response(null, {
+      status: 204,
+      headers: { "Cache-Control": CACHE_CONTROL },
+    });
   }
 
   const isPlaying = song.is_playing;
@@ -74,7 +81,7 @@ export async function GET() {
       status: 200,
       headers: {
         "Content-Type": "application/json",
-        "Cache-Control": "public, s-maxage=60, stale-while-revalidate=30",
+        "Cache-Control": CACHE_CONTROL,
       },
     }
   );
